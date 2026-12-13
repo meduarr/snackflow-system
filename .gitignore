@@ -1,9 +1,5 @@
-# Cache do Python
 __pycache__/
 *.pyc
-
 # Banco de dados local (dados reais do restaurante)
 dados/
 
-# README
-README.md
